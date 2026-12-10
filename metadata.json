@@ -1,0 +1,8 @@
+{
+  "name": "Remix VoxGenAI 3.0",
+  "description": "A generative voice interface for designing, cloning, and customizing synthetic voices using the Gradio API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
